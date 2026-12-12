@@ -1,0 +1,28 @@
+# Credenciales y configuraciones privadas
+.env
+.env.*
+!.env.example
+
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Configuraciones locales
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+
+# Material original del docente
+01_Documentacion/Material_Docente/
